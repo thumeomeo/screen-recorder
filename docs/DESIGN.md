@@ -1,7 +1,7 @@
-# Tiêu chí đẹp / phèn
+# Tiêu chí thiết kế (đẹp / phèn)
 
 Rút từ Apple Human Interface Guidelines: [App icons](https://developer.apple.com/design/human-interface-guidelines/app-icons) và [Materials](https://developer.apple.com/design/human-interface-guidelines/materials).
-Mục đánh dấu (suy ra) là cách mình áp dụng, không phải lời Apple.
+Mục đánh dấu (suy ra) là cách dự án áp dụng, không phải lời Apple.
 
 ## Icon
 
@@ -14,20 +14,18 @@ Mục đánh dấu (suy ra) là cách mình áp dụng, không phải lời Appl
 | Nội dung nằm giữa | Hình chạm sát mép |
 | Không chữ | Chữ trong icon |
 
-### Nhận xét của chủ app (21/12/2026)
+### Đánh giá các mẫu icon
 
-Phần này là gu thật của người dùng app, ưu tiên hơn các bảng tiêu chí.
+| Mẫu | Kết quả |
+|---|---|
+| 4: quả cầu kính trên nền đen, dải sáng ấm | **Chọn**, là icon hiện tại |
+| 3: quả cầu kính trên nền trắng | Dự phòng |
+| 5: công tắc kính | Dự phòng |
+| 1, 2: ô màu phẳng, symbol nét đậm | Loại: dễ ra cảm giác Android |
+| 6: thấu kính trên dải màu | Loại: hình bên trong rối |
+| Vành cầu vồng, viên island (đợt trước) | Loại: trông như hệ điều hành nhái |
 
-| Mẫu | Đánh giá | Ghi chú |
-|---|---|---|
-| **4: quả cầu kính trên nền đen, dải sáng ấm** | **Chọn** | Icon hiện tại |
-| 3: quả cầu kính trên nền trắng | Tạm được | |
-| 5: công tắc kính | Tạm được | |
-| 1, 2: ô màu phẳng, symbol nét đậm | Không chọn | "Trông rất Android", nhưng sau đó nói cũng không xấu lắm |
-| 6: thấu kính trên dải màu | **Rất xấu** | |
-| Prism, Night, Island, Drop (đợt trước) | **Rất xấu** | Giống hệ điều hành nhái (Redmi, Xiaomi), không ra iOS |
-
-Rút ra (mình suy đoán): nên có chiều sâu, vật liệu kính và ánh sáng thật trên nền tối giản. Tránh ô màu phẳng, vành màu cầu vồng kiểu vẽ vector, và hình kính bị méo.
+Kết luận: ưu tiên chiều sâu, vật liệu kính và ánh sáng trên nền tối giản. Xem tất cả mẫu ở [icon-options.png](images/icon-options.png).
 
 ## Kính (Liquid Glass)
 
@@ -51,3 +49,6 @@ Rút ra (mình suy đoán): nên có chiều sâu, vật liệu kính và ánh s
 ## Không dùng
 
 Kiểu Android/Material, kiểu iOS cũ (thẻ trắng, dòng kẻ, chữ link xanh), quả cầu bóng 3D.
+
+
+Icon và giao diện là tác phẩm tự vẽ bằng mã, lấy cảm hứng từ các trang thiết kế công khai của Apple; dự án không kèm tài nguyên nào của Apple.

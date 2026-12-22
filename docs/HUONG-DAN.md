@@ -1,7 +1,7 @@
-# Screen Recorder
+# Hướng dẫn dùng
 
 ## Mở app
-Bấm đúp **Screen Recorder** (shortcut trong thư mục này). App nằm trên taskbar.
+Bấm đúp **Screen Recorder** (shortcut trong thư mục app), hoặc `Start.cmd` nếu chưa cài. App nằm trên taskbar.
 
 **Ghim vào taskbar (làm một lần):** khi app đang mở, chuột phải vào biểu tượng Screen Recorder trên taskbar → **Pin to taskbar**.
 
@@ -21,9 +21,10 @@ Bấm đúp **Screen Recorder** (shortcut trong thư mục này). App nằm trê
 | Ctrl+Shift+M | Bật / tắt micro |
 
 ## Lưu ý
-- Video (MP4) lưu ở `F:\ScreenRecorder\Recordings`.
+- Video (MP4) lưu trong thư mục `Recordings` của app. Muốn video nằm ở ổ nào thì đặt cả thư mục app ở ổ đó.
 - Giao diện của app không xuất hiện trong video (và cả trong ảnh chụp màn hình).
 - Vừa thu âm máy vừa thu micro khi mở loa ngoài sẽ bị vọng tiếng: nên đeo tai nghe.
+- Chuyển thư mục app sang chỗ khác: chạy `scripts\create-shortcut.ps1` để tạo lại shortcut.
 
 ## Thư mục
-`app` mã nguồn · `bin` ffmpeg · `data` cài đặt, log, cache · `node_modules` Electron · `Recordings` video
+`app` mã nguồn · `scripts` tiện ích · `docs` tài liệu · `data` cài đặt, log, cache · `Recordings` video
