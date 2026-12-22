@@ -1,0 +1,28 @@
+{
+  "name": "screen-recorder",
+  "version": "1.0.0",
+  "description": "Screen recorder for Windows with system audio, optional microphone and a Liquid Glass style UI",
+  "author": "thumeomeo",
+  "license": "MIT",
+  "private": true,
+  "main": "app/main.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thumeomeo/screen-recorder.git"
+  },
+  "scripts": {
+    "start": "electron .",
+    "icon": "electron app/icon-maker.js",
+    "check": "node --check app/main.js && node --check app/preload.js && node --check app/icon-maker.js && node --check app/ui/renderer.js && node --check app/ui/glass.js"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0"
+  },
+  "devDependencies": {
+    "electron": "40.10.6"
+  },
+  "allowScripts": {
+    "electron": true,
+    "ffmpeg-static": true
+  }
+}

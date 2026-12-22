@@ -1,0 +1,8 @@
+# Dữ liệu cá nhân và video quay được: không bao giờ đưa lên git
+/Recordings/
+/data/
+/bin/
+node_modules/
+*.lnk
+.npmrc
+*.log
