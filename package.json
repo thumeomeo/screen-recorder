@@ -1,6 +1,6 @@
 {
   "name": "screen-recorder",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Screen recorder for Windows with system audio, optional microphone and a Liquid Glass style UI",
   "author": "thumeomeo",
   "license": "MIT",

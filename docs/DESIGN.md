@@ -1,5 +1,7 @@
 # Tiêu chí thiết kế (đẹp / phèn)
 
+**Tiếng Việt** · [English](DESIGN.en.md)
+
 Rút từ Apple Human Interface Guidelines: [App icons](https://developer.apple.com/design/human-interface-guidelines/app-icons) và [Materials](https://developer.apple.com/design/human-interface-guidelines/materials).
 Mục đánh dấu (suy ra) là cách dự án áp dụng, không phải lời Apple.
 

@@ -209,7 +209,7 @@ function preview() {
     g.fillText('Screen Recorder', x + 104, y + 40);
     g.fillStyle = '#86868b';
     g.font = '400 20px "Segoe UI"';
-    g.fillText(`Mẫu ${n}`, x + 104, y + 70);
+    g.fillText(`Mẫu ${n} · Option ${n}`, x + 104, y + 70);
   }
   [['#1c1c1e', 940], ['#ffffff', 1120]].forEach(([color, y]) => {
     card(780, y, 380, 100, 26, color);

@@ -1,5 +1,7 @@
 # Cấu trúc mã
 
+**Tiếng Việt** · [English](ARCHITECTURE.en.md)
+
 Electron 40, HTML/CSS/JS thuần, không framework và không bước build.
 
 | File | Vai trò |

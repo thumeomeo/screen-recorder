@@ -1,5 +1,7 @@
 # Đóng góp
 
+**Tiếng Việt** · [English](CONTRIBUTING.en.md)
+
 ## Chạy để phát triển
 
 ```powershell

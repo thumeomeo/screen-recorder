@@ -1,11 +1,11 @@
 # Thành phần bên thứ ba / Third-party notices
 
-| Thành phần | Dùng để làm gì | Giấy phép |
+| Thành phần / Component | Dùng để làm gì / Used for | Giấy phép / License |
 |---|---|---|
-| [Inter](https://github.com/rsms/inter) | Font chữ, kèm trong `app/ui/fonts` | SIL OFL 1.1, xem [LICENSE-Inter.txt](app/ui/fonts/LICENSE-Inter.txt) |
-| [Framework7 Icons](https://github.com/framework7io/framework7-icons) | Các icon SVG trong `app/ui/index.html` | MIT, nguyên văn bên dưới |
-| [Electron](https://github.com/electron/electron) | Nền chạy app, tải khi `npm install` | MIT |
-| [ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) và [FFmpeg](https://ffmpeg.org) | Đóng gói MP4, tải khi `npm install`, không kèm trong repo | GPL-3.0 |
+| [Inter](https://github.com/rsms/inter) | Font chữ, kèm trong / Typeface, bundled in `app/ui/fonts` | SIL OFL 1.1, xem / see [LICENSE-Inter.txt](app/ui/fonts/LICENSE-Inter.txt) |
+| [Framework7 Icons](https://github.com/framework7io/framework7-icons) | Các icon SVG trong / SVG icons in `app/ui/index.html` | MIT, nguyên văn bên dưới / full text below |
+| [Electron](https://github.com/electron/electron) | Nền chạy app, tải khi / App runtime, downloaded by `npm install` | MIT |
+| [ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) và [FFmpeg](https://ffmpeg.org) | Đóng gói MP4, tải khi `npm install`, không kèm trong repo / MP4 packaging, downloaded by `npm install`, not in the repo | GPL-3.0 |
 
 ## Framework7 Icons
 

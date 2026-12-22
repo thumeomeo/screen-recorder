@@ -2,7 +2,7 @@
 <h1 align="center">Screen Recorder</h1>
 <p align="center">App quay màn hình cho Windows: thu âm thanh máy, thêm micro khi cần, giao diện kính kiểu Liquid Glass.<br>
 A Windows screen recorder with system audio, optional microphone and a Liquid Glass style UI.</p>
-<p align="center"><a href="README.en.md">English</a> · <a href="docs/HUONG-DAN.md">Hướng dẫn dùng</a> · <a href="docs/DESIGN.md">Thiết kế</a> · <a href="docs/ARCHITECTURE.md">Cấu trúc mã</a></p>
+<p align="center"><b>Tiếng Việt</b> · <a href="README.en.md">English</a> · <a href="docs/HUONG-DAN.md">Hướng dẫn dùng</a> · <a href="docs/DESIGN.md">Thiết kế</a> · <a href="docs/ARCHITECTURE.md">Cấu trúc mã</a></p>
 
 ## Tính năng
 

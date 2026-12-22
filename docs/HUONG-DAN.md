@@ -1,5 +1,7 @@
 # Hướng dẫn dùng
 
+**Tiếng Việt** · [English](USAGE.en.md)
+
 ## Mở app
 Bấm đúp **Screen Recorder** (shortcut trong thư mục app), hoặc `Start.cmd` nếu chưa cài. App nằm trên taskbar.
 
